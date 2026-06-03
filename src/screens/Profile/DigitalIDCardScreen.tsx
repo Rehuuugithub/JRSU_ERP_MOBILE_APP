@@ -3,6 +3,7 @@ import { View, Text, StyleSheet, Image, ActivityIndicator } from 'react-native';
 import { useThemeStore } from '../../store';
 import { profileApi } from '../../api/profileApi';
 import { DigitalID } from '../../types/profile';
+import { resolveProfileImage } from '../../utils/imageResolver';
 import { typography } from '../../theme/typography';
 import { spacing, borderRadius, shadows } from '../../theme/spacing';
 import { palette } from '../../theme/colors';
@@ -54,7 +55,7 @@ const DigitalIDCardScreen: React.FC = () => {
 
         {/* Content */}
         <View style={styles.cardContent}>
-          <Image source={{ uri: data.photoUrl }} style={styles.avatar} />
+          <Image source={resolveProfileImage(data.photoUrl)} style={styles.avatar} />
           
           <Text style={[typography.h3, { color: theme.textPrimary, marginTop: spacing.md }]}>
             {data.name}

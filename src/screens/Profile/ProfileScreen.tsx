@@ -15,6 +15,7 @@ import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { ProfileStackParamList } from '../../navigation/ProfileStack';
 import { useAuthStore, useThemeStore } from '../../store';
+import { resolveProfileImage } from '../../utils/imageResolver';
 import { AppButton } from '../../components';
 import { typography } from '../../theme/typography';
 import { spacing, borderRadius, shadows } from '../../theme/spacing';
@@ -46,7 +47,7 @@ const ProfileScreen: React.FC = () => {
     >
       {/* Avatar */}
       <View style={styles.avatarSection}>
-        <Image source={{ uri: user.profileImageUrl }} style={styles.avatar} />
+        <Image source={resolveProfileImage(user.profileImageUrl)} style={styles.avatar} />
         <Text style={[typography.h2, { color: theme.textPrimary, marginTop: spacing.md }]}>
           {user.firstName} {user.lastName}
         </Text>

@@ -64,7 +64,7 @@ const HomeScreen: React.FC<{ navigation: any }> = ({ navigation }) => {
     { id: '1', label: 'Attendance', icon: '✅', color: palette.success[500], onPress: () => navigation.navigate('Attendance') },
     { id: '2', label: 'Timetable', icon: '📅', color: palette.info[500], onPress: () => {} },
     { id: '3', label: 'Assignments', icon: '📝', color: palette.primary[500], onPress: () => navigation.navigate('Assignments') },
-    { id: '4', label: 'Results', icon: '🎓', color: palette.secondary[500], onPress: () => {} },
+    { id: '4', label: 'Results', icon: '🎓', color: palette.secondary[500], onPress: () => navigation.navigate('Results') },
     { id: '5', label: 'Fees', icon: '💳', color: palette.warning[500], onPress: () => {} },
     { id: '6', label: 'Exams', icon: '📋', color: palette.error[500], onPress: () => navigation.navigate('Exams') },
     { id: '7', label: 'Placement', icon: '💼', color: palette.success[700], onPress: () => {} },

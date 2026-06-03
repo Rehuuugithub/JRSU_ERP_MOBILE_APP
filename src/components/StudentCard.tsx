@@ -8,6 +8,7 @@ import { palette } from '../theme/colors';
 import { typography } from '../theme/typography';
 import { spacing, borderRadius, shadows } from '../theme/spacing';
 import type { User } from '../store/useAuthStore';
+import { resolveProfileImage } from '../utils/imageResolver';
 
 interface StudentCardProps {
   user: User;
@@ -18,7 +19,7 @@ const StudentCard: React.FC<StudentCardProps> = ({ user }) => {
     <View style={styles.card}>
       <View style={styles.gradient}>
         <Image
-          source={{ uri: user.profileImageUrl }}
+          source={resolveProfileImage(user.profileImageUrl)}
           style={styles.avatar}
         />
         <View style={styles.info}>

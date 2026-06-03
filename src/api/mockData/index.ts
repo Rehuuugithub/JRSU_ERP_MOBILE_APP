@@ -17,7 +17,7 @@ export const mockStudent = {
   batch: '2023-26',
   bloodGroup: 'O+',
   dob: '2001-08-15',
-  profileImageUrl: 'https://avatar.iran.liara.run/public/boy',
+  profileImageUrl: require('../../../assets/pfp.png'),
 };
 
 // ─── Attendance ───────────────────────────────────────────
@@ -40,9 +40,9 @@ export const mockTimetable = [
   {
     day: 'Monday',
     classes: [
-      { time: '09:00 AM - 10:00 AM', subject: 'Data Structures', faculty: 'Dr. Smith', room: 'Block A - 101' },
-      { time: '10:15 AM - 11:15 AM', subject: 'Operating Systems', faculty: 'Prof. Johnson', room: 'Block A - 102' },
-      { time: '11:30 AM - 12:30 PM', subject: 'Database Systems', faculty: 'Dr. Lee', room: 'Block B - 201' },
+      { time: '09:00 AM - 10:00 AM', subject: 'Data Structures', faculty: 'Dr. Saleem Sanatan Kujur', room: 'Block A - 101' },
+      { time: '10:15 AM - 11:15 AM', subject: 'Operating Systems', faculty: 'Prof. Vikash Aggarwal', room: 'Block A - 102' },
+      { time: '11:30 AM - 12:30 PM', subject: 'Database Systems', faculty: 'Ms. Suchi Priya', room: 'Block B - 201' },
       { time: '02:00 PM - 03:00 PM', subject: 'Computer Networks', faculty: 'Prof. Kumar', room: 'Lab 3' },
     ],
   },
@@ -50,31 +50,31 @@ export const mockTimetable = [
     day: 'Tuesday',
     classes: [
       { time: '09:00 AM - 10:00 AM', subject: 'Computer Networks', faculty: 'Prof. Kumar', room: 'Block A - 103' },
-      { time: '10:15 AM - 11:15 AM', subject: 'Data Structures Lab', faculty: 'Dr. Smith', room: 'Lab 1' },
-      { time: '11:30 AM - 12:30 PM', subject: 'Operating Systems', faculty: 'Prof. Johnson', room: 'Block A - 102' },
+      { time: '10:15 AM - 11:15 AM', subject: 'Data Structures Lab', faculty: 'Dr. Prakash', room: 'Lab 1' },
+      { time: '11:30 AM - 12:30 PM', subject: 'Operating Systems', faculty: 'Prof. Vikash Aggarwal', room: 'Block A - 102' },
     ],
   },
   {
     day: 'Wednesday',
     classes: [
-      { time: '09:00 AM - 10:00 AM', subject: 'Database Systems', faculty: 'Dr. Lee', room: 'Block B - 201' },
-      { time: '10:15 AM - 11:15 AM', subject: 'Data Structures', faculty: 'Dr. Smith', room: 'Block A - 101' },
-      { time: '02:00 PM - 04:00 PM', subject: 'OS Lab', faculty: 'Prof. Johnson', room: 'Lab 2' },
+      { time: '09:00 AM - 10:00 AM', subject: 'Database Systems', faculty: 'Ms. Suchi Priya', room: 'Block B - 201' },
+      { time: '10:15 AM - 11:15 AM', subject: 'Data Structures', faculty: 'Mr. Saleem Sanatan Kujur', room: 'Block A - 101' },
+      { time: '02:00 PM - 04:00 PM', subject: 'OS Lab', faculty: 'Mr. Vikash Aggarwal', room: 'Lab 2' },
     ],
   },
   {
     day: 'Thursday',
     classes: [
-      { time: '09:00 AM - 10:00 AM', subject: 'Operating Systems', faculty: 'Prof. Johnson', room: 'Block A - 102' },
+      { time: '09:00 AM - 10:00 AM', subject: 'Operating Systems', faculty: 'Prof. Vikash Aggarwal', room: 'Block A - 102' },
       { time: '10:15 AM - 11:15 AM', subject: 'Computer Networks', faculty: 'Prof. Kumar', room: 'Block A - 103' },
-      { time: '11:30 AM - 12:30 PM', subject: 'Data Structures', faculty: 'Dr. Smith', room: 'Block A - 101' },
+      { time: '11:30 AM - 12:30 PM', subject: 'Data Structures', faculty: 'Dr. Sourav Kumar', room: 'Block A - 101' },
     ],
   },
   {
     day: 'Friday',
     classes: [
-      { time: '09:00 AM - 10:00 AM', subject: 'Database Systems Lab', faculty: 'Dr. Lee', room: 'Lab 4' },
-      { time: '11:30 AM - 12:30 PM', subject: 'Computer Networks', faculty: 'Prof. Kumar', room: 'Block A - 103' },
+      { time: '09:00 AM - 10:00 AM', subject: 'Database Systems Lab', faculty: 'Ms. Suchi Priya', room: 'Lab 4' },
+      { time: '11:30 AM - 12:30 PM', subject: 'Computer Networks', faculty: 'Prof. Saleem Sanatan Kujur', room: 'Block A - 103' },
     ],
   },
 ];

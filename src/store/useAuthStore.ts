@@ -7,6 +7,7 @@
 
 import { create } from 'zustand';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { mockStudent } from '../api/mockData';
 
 export interface User {
   id: string;
@@ -60,9 +61,13 @@ export const useAuthStore = create<AuthState>((set) => ({
       const token = await AsyncStorage.getItem(AUTH_TOKEN_KEY);
       const userJson = await AsyncStorage.getItem(AUTH_USER_KEY);
       if (token && userJson) {
+        const parsedUser = JSON.parse(userJson);
+        if (parsedUser.id === mockStudent.id) {
+          Object.assign(parsedUser, mockStudent);
+        }
         set({
           token,
-          user: JSON.parse(userJson),
+          user: parsedUser,
           isAuthenticated: true,
           isLoading: false,
         });

@@ -5,6 +5,7 @@ import AttendanceStack from './AttendanceStack';
 import MaterialsStack from './MaterialsStack';
 import AssignmentsStack from './AssignmentsStack';
 import ExamsStack from './ExamsStack';
+import ResultsStack from './ResultsStack';
 
 export type AppStackParamList = {
   MainTabs: undefined;
@@ -12,6 +13,7 @@ export type AppStackParamList = {
   Materials: undefined;
   Assignments: undefined;
   Exams: undefined;
+  Results: undefined;
 };
 
 const Stack = createNativeStackNavigator<AppStackParamList>();
@@ -24,6 +26,7 @@ const AppStack: React.FC = () => {
       <Stack.Screen name="Materials" component={MaterialsStack} />
       <Stack.Screen name="Assignments" component={AssignmentsStack} />
       <Stack.Screen name="Exams" component={ExamsStack} />
+      <Stack.Screen name="Results" component={ResultsStack} />
     </Stack.Navigator>
   );
 };
